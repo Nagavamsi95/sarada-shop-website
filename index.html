@@ -1,38 +1,178 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sarada Building Material Supply</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SARADA Building Material Supply</title>
+
 <style>
-  :root { --bg:#faf7f2; --text:#26221d; --accent:#a5451c; color-scheme: light dark; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#1c1a17; --text:#eee8df; --accent:#f08a5d; } }
-  body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-  main { max-width:640px; margin:auto; padding:24px; }
-  h1, h2 { color:var(--accent); line-height:1.25; }
-  a { color:var(--accent); }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #333;
+}
+
+header {
+    background: #713719;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 15px;
+    background: #fff1e5;
+}
+
+.hero h2 {
+    color: #713719;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px #ccc;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #713719;
+}
+
+.contact {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+footer {
+    background: #713719;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
 </style>
 </head>
+
 <body>
-<main>
-  <h1>Sarada Building Material Supply</h1>
-  <p>Supplier of building materials with delivery booking.</p>
 
-  <h2>Materials</h2>
-  <ul>
-    <li>Sand</li>
-    <li>Bricks</li>
-    <li>Cement</li>
-    <li>Iron</li>
-  </ul>
+<header>
+<h1>SARADA</h1>
+<p>BUILDING MATERIALS SUPPLY</p>
+</header>
 
-  <h2>Contact</h2>
-  <p>Phone: <a href="tel:+917674077843">+91 76740 77843</a></p>
-  <!-- Replace with the address exactly as written on the GST certificate -->
-  <p>Address: PLOT NO. 143, SAHASRA NILAYAM. SRINIVASA SOCIETY,
-NIZAMPET, BACHUPALLY, Medchal - Malkajgiri, Telangana,
-500090 </p>
-  <p>GSTIN:  36GRVPK2004N1Z9</p>
-</main>
+<section class="hero">
+<h2>Your Trusted Building Materials Supplier</h2>
+<p>Quality materials for your construction needs.</p>
+<p>Serving Hyderabad and nearby areas.</p>
+</section>
+
+<div class="container">
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?w=600" alt="Sand">
+<h3>Sand</h3>
+<p>Quality construction sand.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?w=600" alt="Bricks">
+<h3>Bricks</h3>
+<p>Building bricks for construction.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?w=600" alt="Cement">
+<h3>Cement</h3>
+<p>Cement for construction projects.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600" alt="Iron and Steel">
+<h3>Iron & Steel</h3>
+<p>Construction steel materials.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517089596392-fb9a9033f0f5?w=600" alt="Gravel and Stone">
+<h3>Gravel & Stone</h3>
+<p>Quality aggregates and stones.</p>
+</div>
+
+</div>
+
+<div class="contact">
+
+<h2>Contact Koteswararao</h2>
+
+<p>Phone: +91 76740 77843</p>
+
+<p>Address: PLOT NO. 143, SAHASRA NILAYAM,
+SRINIVASA SOCIETY, NIZAMPET, BACHUPALLY,
+Medchal - Malkajgiri, Telangana - 500090</p>
+
+<p>GSTIN: 36GRVPK2004N1Z9 </p>
+
+<a class="button"
+href="https://wa.me/917674077843">
+Chat with us on WhatsApp
+</a>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 SARADA Building Materials Supply</p>
+</footer>
+
 </body>
 </html>
